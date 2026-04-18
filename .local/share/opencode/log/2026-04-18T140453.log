@@ -1,0 +1,14 @@
+INFO  2026-04-18T14:04:53 +495ms service=server-proxy version=1.4.11 args=[] process_role=main run_id=3d3997a7-bd1d-4621-997c-3cc4e7b6834f opencode
+INFO  2026-04-18T14:04:54 +286ms service=server-proxy directory=/home/chronos/.opencode creating instance
+INFO  2026-04-18T14:04:54 +4ms service=project directory=/home/chronos/.opencode fromDirectory
+INFO  2026-04-18T14:04:54 +17ms service=db path=/home/chronos/.local/share/opencode/opencode.db opening database
+INFO  2026-04-18T14:04:54 +22ms service=db count=12 mode=bundled applying migrations
+INFO  2026-04-18T14:04:54 +13ms service=tui.plugin id=internal:home-footer loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:home-tips loading internal tui plugin
+INFO  2026-04-18T14:04:54 +1ms service=tui.plugin id=internal:sidebar-context loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:sidebar-mcp loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:sidebar-lsp loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:sidebar-todo loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:sidebar-files loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:sidebar-footer loading internal tui plugin
+INFO  2026-04-18T14:04:54 +0ms service=tui.plugin id=internal:plugin-manager loading internal tui plugin

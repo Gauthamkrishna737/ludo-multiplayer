@@ -1,0 +1,17 @@
+INFO  2026-04-18T13:33:49 +663ms service=server-proxy version=1.4.11 args=[] process_role=main run_id=ad06c512-d20e-4ec2-ad88-cfd4478dc551 opencode
+INFO  2026-04-18T13:33:49 +334ms service=server-proxy directory=/home/chronos/.opencode creating instance
+INFO  2026-04-18T13:33:49 +8ms service=project directory=/home/chronos/.opencode fromDirectory
+INFO  2026-04-18T13:33:49 +46ms service=db path=/home/chronos/.local/share/opencode/opencode.db opening database
+INFO  2026-04-18T13:33:49 +23ms service=db count=12 mode=bundled applying migrations
+INFO  2026-04-18T13:33:49 +14ms service=tui.plugin id=internal:home-footer loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:home-tips loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:sidebar-context loading internal tui plugin
+INFO  2026-04-18T13:33:49 +1ms service=tui.plugin id=internal:sidebar-mcp loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:sidebar-lsp loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:sidebar-todo loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:sidebar-files loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:sidebar-footer loading internal tui plugin
+INFO  2026-04-18T13:33:49 +0ms service=tui.plugin id=internal:plugin-manager loading internal tui plugin
+ERROR 2026-04-18T13:43:00 +550791ms service=server-proxy e=setRawMode failed with errno: 5 exception
+ERROR 2026-04-18T13:43:00 +1ms service=server-proxy error=setRawMode failed with errno: 5 process error
+ERROR 2026-04-18T13:43:00 +21ms service=server-proxy e=EIO: i/o error, write exception

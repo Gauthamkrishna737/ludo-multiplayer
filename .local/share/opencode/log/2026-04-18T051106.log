@@ -1,0 +1,1111 @@
+INFO  2026-04-18T05:11:06 +310ms service=server method=GET path=/session request
+INFO  2026-04-18T05:11:06 +1ms service=server status=started method=GET path=/session request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/config/providers request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/config/providers request
+INFO  2026-04-18T05:11:06 +1ms service=server method=GET path=/provider request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/provider request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/experimental/console request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/experimental/console request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/agent request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/agent request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/config request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/config request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/path request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/path request
+INFO  2026-04-18T05:11:06 +1ms service=server method=GET path=/project/current request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/project/current request
+INFO  2026-04-18T05:11:06 +27ms service=server-proxy directory=/home/chronos/.opencode creating instance
+INFO  2026-04-18T05:11:06 +6ms service=project directory=/home/chronos/.opencode fromDirectory
+INFO  2026-04-18T05:11:06 +3ms service=db path=/home/chronos/.local/share/opencode/opencode.db opening database
+INFO  2026-04-18T05:11:06 +11ms service=db count=12 mode=bundled applying migrations
+INFO  2026-04-18T05:11:06 +17ms service=file init
+INFO  2026-04-18T05:11:06 +55ms service=server-proxy directory=/home/chronos/.opencode bootstrapping
+INFO  2026-04-18T05:11:06 +10ms service=config path=/home/chronos/.config/opencode/config.json loading
+INFO  2026-04-18T05:11:06 +1ms service=config path=/home/chronos/.config/opencode/opencode.json loading
+INFO  2026-04-18T05:11:06 +0ms service=config path=/home/chronos/.config/opencode/opencode.jsonc loading
+INFO  2026-04-18T05:11:06 +20ms service=config path=/home/chronos/.opencode/opencode.json loading
+INFO  2026-04-18T05:11:06 +1ms service=config path=/home/chronos/.opencode/opencode.jsonc loading
+INFO  2026-04-18T05:11:06 +11ms service=plugin name=kT loading internal plugin
+INFO  2026-04-18T05:11:06 +0ms service=plugin name=uT loading internal plugin
+INFO  2026-04-18T05:11:06 +1ms service=plugin name=Vg loading internal plugin
+INFO  2026-04-18T05:11:06 +0ms service=plugin name=OK loading internal plugin
+INFO  2026-04-18T05:11:06 +0ms service=plugin name=zg loading internal plugin
+INFO  2026-04-18T05:11:06 +0ms service=plugin name=Fg loading internal plugin
+INFO  2026-04-18T05:11:06 +1ms service=bus type=* subscribing
+INFO  2026-04-18T05:11:06 +2ms service=bus type=command.executed subscribing
+INFO  2026-04-18T05:11:06 +6ms service=provider status=started state
+INFO  2026-04-18T05:11:06 +9ms service=server status=completed duration=182 method=GET path=/path request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=181 method=GET path=/project/current request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=182 method=GET path=/experimental/console request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=182 method=GET path=/config request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=183 method=GET path=/session request
+INFO  2026-04-18T05:11:06 +34ms service=provider init
+INFO  2026-04-18T05:11:06 +9ms service=lsp all LSPs are disabled
+INFO  2026-04-18T05:11:06 +1ms service=bus type=session.updated subscribing
+INFO  2026-04-18T05:11:06 +0ms service=bus type=message.updated subscribing
+INFO  2026-04-18T05:11:06 +0ms service=bus type=message.part.updated subscribing
+INFO  2026-04-18T05:11:06 +0ms service=bus type=session.diff subscribing
+INFO  2026-04-18T05:11:06 +0ms service=bus type=session.deleted subscribing
+INFO  2026-04-18T05:11:06 +1ms service=format all formatters are disabled
+INFO  2026-04-18T05:11:06 +0ms service=format init
+INFO  2026-04-18T05:11:06 +3ms service=file.watcher directory=/home/chronos/.opencode init
+INFO  2026-04-18T05:11:06 +2ms service=file.watcher directory=/home/chronos/.opencode platform=linux backend=inotify watcher backend
+INFO  2026-04-18T05:11:06 +22ms service=provider providerID=opencode found
+INFO  2026-04-18T05:11:06 +0ms service=provider status=completed duration=82 state
+INFO  2026-04-18T05:11:06 +46ms service=server status=completed duration=300 method=GET path=/provider request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=301 method=GET path=/config/providers request
+INFO  2026-04-18T05:11:06 +18ms service=server status=completed duration=318 method=GET path=/agent request
+INFO  2026-04-18T05:11:06 +181ms service=server method=GET path=/command request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/command request
+INFO  2026-04-18T05:11:06 +3ms service=skill count=0 init
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=4 method=GET path=/command request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/lsp request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/lsp request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/lsp request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/mcp request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/mcp request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/mcp request
+INFO  2026-04-18T05:11:06 +1ms service=server method=GET path=/experimental/resource request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/experimental/resource request
+INFO  2026-04-18T05:11:06 +0ms service=server status=completed duration=0 method=GET path=/experimental/resource request
+INFO  2026-04-18T05:11:06 +1ms service=server method=GET path=/formatter request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/formatter request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/formatter request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/session/status request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/session/status request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/session/status request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/provider/auth request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/provider/auth request
+INFO  2026-04-18T05:11:06 +5ms service=server status=completed duration=5 method=GET path=/provider/auth request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/vcs request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/vcs request
+INFO  2026-04-18T05:11:06 +2ms service=server status=completed duration=2 method=GET path=/vcs request
+INFO  2026-04-18T05:11:06 +0ms service=server method=GET path=/experimental/workspace request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/experimental/workspace request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/experimental/workspace request
+INFO  2026-04-18T05:11:06 +5ms service=server method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T05:11:06 +0ms service=server status=started method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T05:11:06 +1ms service=server status=completed duration=1 method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T05:11:12 +5329ms service=server method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +0ms service=server status=started method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +5ms service=server status=completed duration=5 method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +6ms service=server method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +0ms service=server status=started method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +3ms service=server status=completed duration=3 method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y request
+INFO  2026-04-18T05:11:12 +0ms service=server method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:12 +0ms service=server status=started method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:12 +7ms service=server status=completed duration=7 method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:12 +0ms service=server method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/todo request
+INFO  2026-04-18T05:11:12 +0ms service=server status=started method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/todo request
+INFO  2026-04-18T05:11:12 +2ms service=server status=completed duration=2 method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/todo request
+INFO  2026-04-18T05:11:12 +1ms service=server method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/diff request
+INFO  2026-04-18T05:11:12 +0ms service=server status=started method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/diff request
+INFO  2026-04-18T05:11:12 +12ms service=server status=completed duration=12 method=GET path=/session/ses_26107953affeOK7wuV7pkLv53Y/diff request
+INFO  2026-04-18T05:11:18 +6634ms service=server method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:18 +0ms service=server status=started method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:18 +29ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:18 +5ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:18 +6ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:18 +4ms service=server status=completed duration=44 method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:18 +3ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:18 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=0 loop
+INFO  2026-04-18T05:11:18 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:18 +4ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:11:18 +11ms service=bash-tool shell=/bin/bash bash tool using shell
+INFO  2026-04-18T05:11:18 +2ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:11:18 +1ms service=tool.registry status=started bash
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:11:18 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:18 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:11:18 +1ms service=tool.registry status=completed duration=1 todowrite
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:11:18 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:11:18 +5ms service=session.prompt status=completed duration=21 resolveTools
+INFO  2026-04-18T05:11:18 +10ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:18 +4ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:18 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:18 +17ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f00201a001p9zZz4P7dj0ybw process
+INFO  2026-04-18T05:11:18 +3ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:11:18 +1ms service=provider status=started providerID=opencode getSDK
+INFO  2026-04-18T05:11:18 +0ms service=provider providerID=opencode pkg=@ai-sdk/anthropic using bundled provider
+INFO  2026-04-18T05:11:18 +5ms service=provider status=completed duration=5 providerID=opencode getSDK
+INFO  2026-04-18T05:11:18 +22ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:21 +2261ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +2ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:21 +2ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:21 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +7ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +73ms service=permission permission=bash pattern=find /home/chronos -name "*.svg" 2>/dev/null ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:21 +0ms service=permission permission=bash pattern=find /home/chronos -name "*.svg" 2>/dev/null action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:11:21 +5ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +481ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +17ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +12ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:21 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:21 +9ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:21 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:21 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=1 loop
+INFO  2026-04-18T05:11:21 +12ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:21 +2ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:11:21 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:11:21 +1ms service=tool.registry status=completed duration=1 question
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:11:21 +1ms service=tool.registry status=completed duration=1 read
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:11:21 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:21 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:11:21 +1ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:11:21 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:11:21 +5ms service=session.prompt status=completed duration=10 resolveTools
+INFO  2026-04-18T05:11:21 +6ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:21 +13ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:21 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:21 +4ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f002bbd001RqQLqwjfyokGXJ process
+INFO  2026-04-18T05:11:21 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:11:21 +6ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:23 +1532ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:23 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:23 +2ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:23 +2ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:23 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:23 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:23 +6ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:23 +2ms service=permission permission=external_directory pattern=/home/chronos/* ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:23 +0ms service=permission permission=external_directory pattern=/home/chronos/* action={"permission":"external_directory","pattern":"*","action":"ask"} evaluated
+INFO  2026-04-18T05:11:23 +4ms service=permission id=per_d9f0031fa0012y0nGGIaYv5Pq3 permission=external_directory patterns=["/home/chronos/*"] asking
+INFO  2026-04-18T05:11:23 +0ms service=bus type=permission.asked publishing
+INFO  2026-04-18T05:11:28 +5374ms service=server method=POST path=/permission/per_d9f0031fa0012y0nGGIaYv5Pq3/reply request
+INFO  2026-04-18T05:11:28 +0ms service=server status=started method=POST path=/permission/per_d9f0031fa0012y0nGGIaYv5Pq3/reply request
+INFO  2026-04-18T05:11:28 +4ms service=bus type=permission.replied publishing
+INFO  2026-04-18T05:11:28 +1ms service=permission permission=read pattern=/home/chronos/Screenshot 2026-04-07 at 21-16-55 Pin on bricolage.svg ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:28 +0ms service=permission permission=read pattern=/home/chronos/Screenshot 2026-04-07 at 21-16-55 Pin on bricolage.svg action={"permission":"read","pattern":"*","action":"allow"} evaluated
+INFO  2026-04-18T05:11:28 +2ms service=server status=completed duration=7 method=POST path=/permission/per_d9f0031fa0012y0nGGIaYv5Pq3/reply request
+INFO  2026-04-18T05:11:28 +21ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:28 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:28 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:28 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:28 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:28 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=2 loop
+INFO  2026-04-18T05:11:28 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:28 +2ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=completed duration=1 question
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=completed duration=1 bash
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=completed duration=1 read
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:11:28 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:28 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:11:28 +1ms service=tool.registry status=completed duration=1 todowrite
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:11:28 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:11:28 +1ms service=session.prompt status=completed duration=7 resolveTools
+INFO  2026-04-18T05:11:28 +1ms service=lsp file=/home/chronos/Screenshot 2026-04-07 at 21-16-55 Pin on bricolage.svg touching file
+INFO  2026-04-18T05:11:28 +5ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:28 +4ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:28 +18ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:28 +7ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f004723001B1iRhixaQHAc4Z process
+INFO  2026-04-18T05:11:28 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:11:28 +6ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:32 +3164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:32 +895ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:32 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:33 +546ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:33 +6ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:33 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:33 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:33 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:33 +80ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:33 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:33 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:33 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:33 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=3 loop
+INFO  2026-04-18T05:11:33 +2ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y exiting loop
+INFO  2026-04-18T05:11:33 +4ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:33 +0ms service=bus type=session.idle publishing
+INFO  2026-04-18T05:11:33 +4ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:33 +3ms service=session.compaction pruning
+INFO  2026-04-18T05:11:33 +2ms service=session.compaction pruned=0 total=4 found
+INFO  2026-04-18T05:11:33 +0ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:33 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:44 +11084ms service=server method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:44 +0ms service=server status=started method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:44 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:44 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:44 +2ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:44 +1ms service=server status=completed duration=10 method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:11:44 +2ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:44 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=0 loop
+INFO  2026-04-18T05:11:44 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:44 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:11:44 +1ms service=tool.registry status=completed duration=1 glob
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:11:44 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:44 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:11:44 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:11:44 +2ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:11:44 +3ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:44 +2ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:44 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:44 +6ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f008525001IolFYDiT5zq29D process
+INFO  2026-04-18T05:11:44 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:11:44 +8ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:46 +1944ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:46 +174ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:46 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:47 +268ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:47 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:47 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:11:47 +11ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:47 +75ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:11:47 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:47 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:11:47 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:47 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=1 loop
+INFO  2026-04-18T05:11:47 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y exiting loop
+INFO  2026-04-18T05:11:47 +3ms service=bus type=session.status publishing
+INFO  2026-04-18T05:11:47 +0ms service=bus type=session.idle publishing
+INFO  2026-04-18T05:11:47 +3ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:11:47 +1ms service=session.compaction pruning
+INFO  2026-04-18T05:11:47 +2ms service=session.compaction pruned=0 total=194 found
+INFO  2026-04-18T05:11:47 +0ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:11:47 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:21 +34265ms service=server method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:12:21 +0ms service=server status=started method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:12:21 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:21 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:21 +1ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:21 +2ms service=server status=completed duration=8 method=POST path=/session/ses_26107953affeOK7wuV7pkLv53Y/message request
+INFO  2026-04-18T05:12:21 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:21 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=0 loop
+INFO  2026-04-18T05:12:21 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:21 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:21 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:21 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:21 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:21 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:21 +1ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:12:21 +5ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:21 +1ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:21 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:21 +7ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f0114e1001h7S8OdK0pJs8WJ process
+INFO  2026-04-18T05:12:21 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:21 +5ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:23 +1878ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:24 +725ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:24 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:25 +1665ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:25 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:25 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +8ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +3ms service=permission permission=edit pattern=home/chronos/.opencode/svg_reveal.py ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:25 +0ms service=permission permission=edit pattern=home/chronos/.opencode/svg_reveal.py action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:25 +1ms service=format file=/home/chronos/.opencode/svg_reveal.py formatting
+INFO  2026-04-18T05:12:25 +0ms service=bus type=file.edited publishing
+INFO  2026-04-18T05:12:25 +1ms service=bus type=file.watcher.updated publishing
+INFO  2026-04-18T05:12:25 +0ms service=lsp file=/home/chronos/.opencode/svg_reveal.py touching file
+INFO  2026-04-18T05:12:25 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +64ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:25 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:25 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:25 +3ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:25 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=1 loop
+INFO  2026-04-18T05:12:25 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:25 +0ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:25 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:25 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:25 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:25 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:25 +1ms service=tool.registry status=completed duration=1 skill
+INFO  2026-04-18T05:12:25 +1ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:12:25 +15ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:25 +3ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:25 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:25 +6ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f01260c001LGARb5J0rCCQyt process
+INFO  2026-04-18T05:12:25 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:25 +6ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:27 +1888ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:27 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:27 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:28 +286ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:28 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +37ms service=bash-tool arg=/home/chronos/.opencode resolved=/home/chronos/.opencode resolved path
+INFO  2026-04-18T05:12:28 +0ms service=permission permission=bash pattern=manim -pql svg_reveal.py SVGReveal --custom_folders ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:28 +1ms service=permission permission=bash pattern=manim -pql svg_reveal.py SVGReveal --custom_folders action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:28 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +173ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +6ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:28 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:28 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:28 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:28 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=2 loop
+INFO  2026-04-18T05:12:28 +7ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:28 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:28 +2ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:28 +1ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:28 +1ms service=tool.registry status=completed duration=1 glob
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:28 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:28 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:28 +1ms service=tool.registry status=completed duration=2 task
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:28 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:28 +2ms service=session.prompt status=completed duration=8 resolveTools
+INFO  2026-04-18T05:12:28 +10ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:28 +20ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:28 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:28 +32ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f012fa2001I2cMeFeuN7xz1Y process
+INFO  2026-04-18T05:12:28 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:28 +4ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:30 +1861ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +0ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:30 +182ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +27ms service=permission permission=bash pattern=which python3 ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:30 +1ms service=permission permission=bash pattern=which python3 action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:30 +0ms service=permission permission=bash pattern=python3 -c "import manim; print(manim.__file__)" ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:30 +0ms service=permission permission=bash pattern=python3 -c "import manim; print(manim.__file__)" action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:30 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +29ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +114ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +17ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:30 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:30 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:30 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=3 loop
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:30 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:30 +1ms service=tool.registry status=completed duration=1 edit
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:30 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:30 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:30 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:30 +1ms service=session.prompt status=completed duration=2 resolveTools
+INFO  2026-04-18T05:12:30 +3ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:30 +9ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:30 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:30 +3ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f0138bb0011L4wtseTXtIH2S process
+INFO  2026-04-18T05:12:30 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:30 +3ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:32 +1896ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:32 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:32 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:32 +36ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:32 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:32 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:32 +27ms service=permission permission=bash pattern=pip3 install manim ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:32 +0ms service=permission permission=bash pattern=pip3 install manim action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:32 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:32 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:33 +469ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:33 +83ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:33 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:33 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:33 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:33 +0ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:33 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=4 loop
+INFO  2026-04-18T05:12:33 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:33 +0ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:33 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:33 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:33 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:33 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:33 +1ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:12:33 +4ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:33 +2ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:33 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:33 +5ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f0142b10015wyj3tnrLK2Al0 process
+INFO  2026-04-18T05:12:33 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:33 +5ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:36 +3002ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +88ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:36 +590ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:36 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +37ms service=permission permission=bash pattern=ls -la /opt/ /home/**/anaconda* /home/**/miniconda* /home/**/.venv 2>/dev/null ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:36 +0ms service=permission permission=bash pattern=ls -la /opt/ /home/**/anaconda* /home/**/miniconda* /home/**/.venv 2>/dev/null action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:36 +0ms service=permission permission=bash pattern=find /home -name "manim" -type f ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:36 +0ms service=permission permission=bash pattern=find /home -name "manim" -type f action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:36 +0ms service=permission permission=bash pattern=head -5 ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:36 +0ms service=permission permission=bash pattern=head -5 action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:36 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +5ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:36 +24ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:37 +32ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:37 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:37 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:37 +0ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:37 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:37 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:37 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=5 loop
+INFO  2026-04-18T05:12:37 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:37 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:37 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:37 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:37 +1ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:37 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:37 +1ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:12:37 +3ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:37 +3ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:37 +11ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:37 +9ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f01519b001I24s9mGkZu0Z4u process
+INFO  2026-04-18T05:12:37 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:37 +4ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:39 +2571ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:39 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:39 +0ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:39 +106ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:12:39 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:39 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:39 +6ms service=permission permission=bash pattern=/home/chronos/New\ folder/manim_projects/.venv/bin/manim -pql /home/chronos/.opencode/svg_reveal.py SVGReveal --custom_folders ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:39 +1ms service=permission permission=bash pattern=/home/chronos/New\ folder/manim_projects/.venv/bin/manim -pql /home/chronos/.opencode/svg_reveal.py SVGReveal --custom_folders action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:12:39 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:39 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:41 +1595ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:44 +3571ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +109ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +122ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +138ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +125ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +134ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +129ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +146ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:45 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +144ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +201ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +147ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +135ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +121ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:46 +127ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +123ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +119ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +124ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +126ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +131ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +118ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +132ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +58ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:47 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:48 +95ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:49 +1028ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +3051ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +130ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +129ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +117ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +123ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +123ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +127ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:52 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:53 +66ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:53 +5ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:53 +100ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +2938ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +114ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +126ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +121ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +119ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +123ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:56 +115ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:57 +62ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:57 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:57 +95ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +2080ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +25ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +404ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +274ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:12:59 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:59 +6ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:59 +0ms service=bus type=session.status publishing
+INFO  2026-04-18T05:12:59 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=6 loop
+INFO  2026-04-18T05:12:59 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:59 +0ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:12:59 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:12:59 +1ms service=tool.registry status=completed duration=1 write
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:12:59 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:59 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:12:59 +1ms service=tool.registry status=completed duration=1 todowrite
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:12:59 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:12:59 +2ms service=session.prompt status=completed duration=5 resolveTools
+INFO  2026-04-18T05:12:59 +5ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:12:59 +7ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:12:59 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:12:59 +25ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f01ab00001iyTnP1WM3s6Ms1 process
+INFO  2026-04-18T05:12:59 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:12:59 +6ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:02 +2159ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:02 +180ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:02 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:04 +2157ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +31ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +14ms service=permission permission=edit pattern=home/chronos/.opencode/svg_reveal.py ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:04 +0ms service=permission permission=edit pattern=home/chronos/.opencode/svg_reveal.py action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:13:04 +0ms service=format file=/home/chronos/.opencode/svg_reveal.py formatting
+INFO  2026-04-18T05:13:04 +0ms service=bus type=file.edited publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=file.watcher.updated publishing
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +0ms service=lsp file=/home/chronos/.opencode/svg_reveal.py touching file
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +44ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:04 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=7 loop
+INFO  2026-04-18T05:13:04 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:04 +0ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:13:04 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:13:04 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:04 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:13:04 +1ms service=tool.registry status=completed duration=1 websearch
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:13:04 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:13:04 +1ms service=session.prompt status=completed duration=4 resolveTools
+INFO  2026-04-18T05:13:04 +6ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:13:04 +2ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:13:04 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:04 +3ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f01bd2e0014xKl7i1BQakCbw process
+INFO  2026-04-18T05:13:04 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:13:04 +5ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:07 +2766ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:07 +6ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:07 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:07 +47ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:07 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:07 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:07 +17ms service=permission permission=bash pattern=/home/chronos/New\ folder/manim_projects/.venv/bin/manim -pqh /home/chronos/.opencode/svg_reveal.py SVGReveal --custom_folders ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:07 +0ms service=permission permission=bash pattern=/home/chronos/New\ folder/manim_projects/.venv/bin/manim -pqh /home/chronos/.opencode/svg_reveal.py SVGReveal --custom_folders action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-04-18T05:13:07 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:07 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:09 +2132ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +3533ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +136ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +115ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +121ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +127ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:13 +131ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +124ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +147ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +179ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +173ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:14 +162ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:15 +165ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:15 +260ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:15 +156ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:15 +173ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:15 +171ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +165ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +186ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +150ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +166ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +160ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:16 +197ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +153ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +151ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +167ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +163ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +160ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:17 +145ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +168ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +165ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +162ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +156ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:18 +174ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +148ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +149ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +158ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +149ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:19 +153ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +147ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +157ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +172ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +138ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:20 +156ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +156ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +132ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +150ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +136ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:21 +154ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +153ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +180ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +151ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +179ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +175ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:22 +167ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +175ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +206ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +148ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +160ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:23 +162ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +149ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +146ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +133ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +166ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +153ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +139ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +145ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:24 +7ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:25 +237ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:26 +1586ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:29 +3052ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:29 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +144ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +139ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +141ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +161ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:30 +131ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +166ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +173ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +136ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +154ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:31 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +137ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +157ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +150ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +131ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +135ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:32 +174ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +180ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +146ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +135ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +145ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +149ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:33 +137ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:34 +153ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:34 +133ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:34 +5ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:34 +233ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:37 +3140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:37 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:37 +141ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:37 +141ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +154ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +125ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +135ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +148ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +155ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:38 +143ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +141ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +147ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +145ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +133ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:39 +147ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +149ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +152ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +150ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +164ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:40 +157ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +142ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +145ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +160ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +163ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +141ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:41 +140ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:43 +1348ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:43 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:43 +213ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:46 +3288ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:46 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:46 +23ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:46 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:47 +328ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:47 +282ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:47 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:47 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:47 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:47 +1ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:47 +1ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=8 loop
+INFO  2026-04-18T05:13:47 +4ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:47 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started invalid
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started question
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started read
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T05:13:47 +1ms service=tool.registry status=completed duration=1 edit
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started write
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started task
+INFO  2026-04-18T05:13:47 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:47 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T05:13:47 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T05:13:47 +2ms service=session.prompt status=completed duration=3 resolveTools
+INFO  2026-04-18T05:13:47 +5ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:13:47 +7ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:13:47 +8ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:47 +8ms service=session.processor sessionID=ses_26107953affeOK7wuV7pkLv53Y messageID=msg_d9f026429001z3oYWVGatmkolg process
+INFO  2026-04-18T05:13:47 +0ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_26107953affeOK7wuV7pkLv53Y small=false agent=build mode=primary stream
+INFO  2026-04-18T05:13:47 +4ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:50 +2666ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +60ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:50 +397ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:50 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +1ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +0ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T05:13:50 +9ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +82ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T05:13:50 +0ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:50 +2ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:13:50 +0ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:50 +0ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y step=9 loop
+INFO  2026-04-18T05:13:50 +2ms service=session.prompt sessionID=ses_26107953affeOK7wuV7pkLv53Y exiting loop
+INFO  2026-04-18T05:13:50 +2ms service=bus type=session.status publishing
+INFO  2026-04-18T05:13:50 +0ms service=bus type=session.idle publishing
+INFO  2026-04-18T05:13:50 +3ms service=bus type=session.updated publishing
+INFO  2026-04-18T05:13:50 +1ms service=session.compaction pruning
+INFO  2026-04-18T05:13:50 +3ms service=session.compaction pruned=0 total=13014 found
+INFO  2026-04-18T05:13:50 +0ms service=bus type=session.diff publishing
+INFO  2026-04-18T05:13:50 +1ms service=bus type=message.updated publishing
+INFO  2026-04-18T05:14:58 +68087ms service=server-proxy worker shutting down
+INFO  2026-04-18T05:14:58 +3ms service=server-proxy disposing all instances
+INFO  2026-04-18T05:14:58 +3ms service=server-proxy directory=/home/chronos/.opencode disposing instance
+INFO  2026-04-18T05:14:58 +11ms service=bus type=* unsubscribing
+INFO  2026-04-18T05:14:58 +1ms service=bus type=session.updated unsubscribing
+INFO  2026-04-18T05:14:58 +0ms service=bus type=message.updated unsubscribing
+INFO  2026-04-18T05:14:58 +0ms service=bus type=message.part.updated unsubscribing
+INFO  2026-04-18T05:14:58 +0ms service=bus type=session.diff unsubscribing
+INFO  2026-04-18T05:14:58 +1ms service=bus type=session.deleted unsubscribing

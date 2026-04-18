@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/1584795214_1898478303_223132457.mp4'
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/4072820271_3394500337_3712042578.mp4'
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/4072820271_3678819880_578674303.mp4'
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/4072820271_3394500337_3618985850.mp4'
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/4072820271_1252623704_1943476256.mp4'
+file 'file:/home/chronos/New folder/manim_projects/media/videos/circles/480p15/partial_movie_files/CircleAnimation/4072820271_3394500337_4291835338.mp4'

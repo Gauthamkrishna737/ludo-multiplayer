@@ -1,0 +1,256 @@
+INFO  2026-04-18T13:33:50 +508ms service=server method=GET path=/session request
+INFO  2026-04-18T13:33:50 +2ms service=server status=started method=GET path=/session request
+INFO  2026-04-18T13:33:50 +1ms service=server method=GET path=/config/providers request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/config/providers request
+INFO  2026-04-18T13:33:50 +0ms service=server method=GET path=/provider request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/provider request
+INFO  2026-04-18T13:33:50 +1ms service=server method=GET path=/experimental/console request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/experimental/console request
+INFO  2026-04-18T13:33:50 +0ms service=server method=GET path=/agent request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/agent request
+INFO  2026-04-18T13:33:50 +0ms service=server method=GET path=/config request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/config request
+INFO  2026-04-18T13:33:50 +0ms service=server method=GET path=/path request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/path request
+INFO  2026-04-18T13:33:50 +0ms service=server method=GET path=/project/current request
+INFO  2026-04-18T13:33:50 +0ms service=server status=started method=GET path=/project/current request
+INFO  2026-04-18T13:33:50 +36ms service=server-proxy directory=/home/chronos/.opencode creating instance
+INFO  2026-04-18T13:33:50 +9ms service=project directory=/home/chronos/.opencode fromDirectory
+INFO  2026-04-18T13:33:50 +12ms service=db path=/home/chronos/.local/share/opencode/opencode.db opening database
+INFO  2026-04-18T13:33:50 +9ms service=db count=12 mode=bundled applying migrations
+INFO  2026-04-18T13:33:50 +37ms service=file init
+INFO  2026-04-18T13:33:50 +125ms service=server-proxy directory=/home/chronos/.opencode bootstrapping
+INFO  2026-04-18T13:33:50 +16ms service=config path=/home/chronos/.config/opencode/config.json loading
+INFO  2026-04-18T13:33:50 +1ms service=config path=/home/chronos/.config/opencode/opencode.json loading
+INFO  2026-04-18T13:33:50 +1ms service=config path=/home/chronos/.config/opencode/opencode.jsonc loading
+INFO  2026-04-18T13:33:50 +40ms service=config path=/home/chronos/.opencode/opencode.json loading
+INFO  2026-04-18T13:33:50 +1ms service=config path=/home/chronos/.opencode/opencode.jsonc loading
+INFO  2026-04-18T13:33:50 +26ms service=plugin name=kT loading internal plugin
+INFO  2026-04-18T13:33:50 +1ms service=plugin name=uT loading internal plugin
+INFO  2026-04-18T13:33:50 +0ms service=plugin name=Vg loading internal plugin
+INFO  2026-04-18T13:33:50 +1ms service=plugin name=OK loading internal plugin
+INFO  2026-04-18T13:33:50 +0ms service=plugin name=zg loading internal plugin
+INFO  2026-04-18T13:33:50 +0ms service=plugin name=Fg loading internal plugin
+INFO  2026-04-18T13:33:50 +1ms service=bus type=* subscribing
+INFO  2026-04-18T13:33:50 +3ms service=bus type=command.executed subscribing
+INFO  2026-04-18T13:33:50 +9ms service=provider status=started state
+INFO  2026-04-18T13:33:50 +21ms service=server status=completed duration=349 method=GET path=/path request
+INFO  2026-04-18T13:33:50 +1ms service=server status=completed duration=350 method=GET path=/project/current request
+INFO  2026-04-18T13:33:50 +0ms service=server status=completed duration=350 method=GET path=/experimental/console request
+INFO  2026-04-18T13:33:50 +0ms service=server status=completed duration=350 method=GET path=/config request
+INFO  2026-04-18T13:33:50 +0ms service=server status=completed duration=352 method=GET path=/session request
+INFO  2026-04-18T13:33:50 +57ms service=provider init
+INFO  2026-04-18T13:33:50 +8ms service=lsp all LSPs are disabled
+INFO  2026-04-18T13:33:50 +2ms service=bus type=session.updated subscribing
+INFO  2026-04-18T13:33:50 +0ms service=bus type=message.updated subscribing
+INFO  2026-04-18T13:33:50 +0ms service=bus type=message.part.updated subscribing
+INFO  2026-04-18T13:33:50 +0ms service=bus type=session.diff subscribing
+INFO  2026-04-18T13:33:50 +0ms service=bus type=session.deleted subscribing
+INFO  2026-04-18T13:33:50 +1ms service=format all formatters are disabled
+INFO  2026-04-18T13:33:50 +0ms service=format init
+INFO  2026-04-18T13:33:50 +4ms service=file.watcher directory=/home/chronos/.opencode init
+INFO  2026-04-18T13:33:50 +3ms service=file.watcher directory=/home/chronos/.opencode platform=linux backend=inotify watcher backend
+INFO  2026-04-18T13:33:50 +42ms service=provider providerID=opencode found
+INFO  2026-04-18T13:33:50 +0ms service=provider status=completed duration=139 state
+INFO  2026-04-18T13:33:51 +72ms service=server status=completed duration=540 method=GET path=/provider request
+INFO  2026-04-18T13:33:51 +0ms service=server status=completed duration=540 method=GET path=/config/providers request
+INFO  2026-04-18T13:33:51 +25ms service=server status=completed duration=564 method=GET path=/agent request
+INFO  2026-04-18T13:33:51 +536ms service=server method=GET path=/command request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/command request
+INFO  2026-04-18T13:33:51 +4ms service=skill count=0 init
+INFO  2026-04-18T13:33:51 +0ms service=server status=completed duration=4 method=GET path=/command request
+INFO  2026-04-18T13:33:51 +1ms service=server method=GET path=/lsp request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/lsp request
+INFO  2026-04-18T13:33:51 +2ms service=server status=completed duration=1 method=GET path=/lsp request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/mcp request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/mcp request
+INFO  2026-04-18T13:33:51 +2ms service=server status=completed duration=2 method=GET path=/mcp request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/experimental/resource request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/experimental/resource request
+INFO  2026-04-18T13:33:51 +2ms service=server status=completed duration=2 method=GET path=/experimental/resource request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/formatter request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/formatter request
+INFO  2026-04-18T13:33:51 +3ms service=server status=completed duration=3 method=GET path=/formatter request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/session/status request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/session/status request
+INFO  2026-04-18T13:33:51 +2ms service=server status=completed duration=2 method=GET path=/session/status request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/provider/auth request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/provider/auth request
+INFO  2026-04-18T13:33:51 +6ms service=server status=completed duration=6 method=GET path=/provider/auth request
+INFO  2026-04-18T13:33:51 +1ms service=server method=GET path=/vcs request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/vcs request
+INFO  2026-04-18T13:33:51 +4ms service=server status=completed duration=4 method=GET path=/vcs request
+INFO  2026-04-18T13:33:51 +0ms service=server method=GET path=/experimental/workspace request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/experimental/workspace request
+INFO  2026-04-18T13:33:51 +3ms service=server status=completed duration=3 method=GET path=/experimental/workspace request
+INFO  2026-04-18T13:33:51 +22ms service=server method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T13:33:51 +0ms service=server status=started method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T13:33:51 +2ms service=server status=completed duration=2 method=GET path=/experimental/workspace/status request
+INFO  2026-04-18T13:36:16 +144967ms service=server method=POST path=/session request
+INFO  2026-04-18T13:36:16 +1ms service=server status=started method=POST path=/session request
+INFO  2026-04-18T13:36:16 +7ms service=session id=ses_25f319129ffeNE3550iaIJIJoN slug=mighty-planet version=1.4.11 projectID=global directory=/home/chronos/.opencode title=New session - 2026-04-18T13:36:16.598Z time={"created":1776519376598,"updated":1776519376598} created
+INFO  2026-04-18T13:36:16 +7ms service=bus type=session.created publishing
+INFO  2026-04-18T13:36:16 +2ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:16 +6ms service=server status=completed duration=22 method=POST path=/session request
+INFO  2026-04-18T13:36:16 +6ms service=server method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +0ms service=server status=started method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +33ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:16 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:16 +7ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:16 +5ms service=server status=completed duration=49 method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +5ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:16 +2ms service=session.prompt sessionID=ses_25f319129ffeNE3550iaIJIJoN step=0 loop
+INFO  2026-04-18T13:36:16 +8ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:16 +6ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T13:36:16 +15ms service=bash-tool shell=/bin/bash bash tool using shell
+INFO  2026-04-18T13:36:16 +19ms service=tool.registry status=started invalid
+INFO  2026-04-18T13:36:16 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started question
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started read
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T13:36:16 +1ms service=tool.registry status=started edit
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started write
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started task
+INFO  2026-04-18T13:36:16 +1ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T13:36:16 +1ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T13:36:16 +1ms service=tool.registry status=completed duration=3 task
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T13:36:16 +1ms service=tool.registry status=completed duration=1 websearch
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T13:36:16 +0ms service=tool.registry status=started skill
+INFO  2026-04-18T13:36:16 +1ms service=tool.registry status=completed duration=1 skill
+INFO  2026-04-18T13:36:16 +7ms service=session.prompt status=completed duration=48 resolveTools
+INFO  2026-04-18T13:36:16 +22ms service=server method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +1ms service=server status=started method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +6ms service=server status=completed duration=6 method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +19ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:16 +12ms service=llm providerID=opencode modelID=gpt-5-nano sessionID=ses_25f319129ffeNE3550iaIJIJoN small=true agent=title mode=primary stream
+INFO  2026-04-18T13:36:16 +3ms service=provider status=started providerID=opencode getSDK
+INFO  2026-04-18T13:36:16 +0ms service=provider providerID=opencode pkg=@ai-sdk/openai using bundled provider
+INFO  2026-04-18T13:36:16 +13ms service=provider status=completed duration=13 providerID=opencode getSDK
+INFO  2026-04-18T13:36:16 +2ms service=server method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +0ms service=server status=started method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +17ms service=server status=completed duration=17 method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN request
+INFO  2026-04-18T13:36:16 +1ms service=server method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +0ms service=server status=started method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +3ms service=server status=completed duration=3 method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:16 +0ms service=server method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/todo request
+INFO  2026-04-18T13:36:16 +0ms service=server status=started method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/todo request
+INFO  2026-04-18T13:36:16 +4ms service=server status=completed duration=3 method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/todo request
+INFO  2026-04-18T13:36:16 +0ms service=server method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/diff request
+INFO  2026-04-18T13:36:16 +0ms service=server status=started method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/diff request
+INFO  2026-04-18T13:36:16 +32ms service=server status=completed duration=31 method=GET path=/session/ses_25f319129ffeNE3550iaIJIJoN/diff request
+INFO  2026-04-18T13:36:16 +12ms service=bus type=session.diff publishing
+INFO  2026-04-18T13:36:16 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:16 +16ms service=session.processor sessionID=ses_25f319129ffeNE3550iaIJIJoN messageID=msg_da0ce6f2a001KVMFdvAxWw16Yv process
+INFO  2026-04-18T13:36:16 +2ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_25f319129ffeNE3550iaIJIJoN small=false agent=build mode=primary stream
+INFO  2026-04-18T13:36:16 +0ms service=provider status=started providerID=opencode getSDK
+INFO  2026-04-18T13:36:16 +0ms service=provider providerID=opencode pkg=@ai-sdk/anthropic using bundled provider
+INFO  2026-04-18T13:36:16 +7ms service=provider status=completed duration=7 providerID=opencode getSDK
+INFO  2026-04-18T13:36:16 +5ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:19 +2106ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:21 +2609ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:22 +450ms service=server method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:22 +0ms service=server status=started method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:22 +6ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:22 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:22 +4ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:22 +1ms service=server status=completed duration=15 method=POST path=/session/ses_25f319129ffeNE3550iaIJIJoN/message request
+INFO  2026-04-18T13:36:22 +736ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:22 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:23 +605ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:24 +1319ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:24 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:24 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:24 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:24 +2ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:24 +208ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:24 +5ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:24 +10ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:24 +2ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:24 +0ms service=session.prompt sessionID=ses_25f319129ffeNE3550iaIJIJoN step=1 loop
+INFO  2026-04-18T13:36:24 +7ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:25 +1ms service=session.prompt status=started resolveTools
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=started invalid
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started question
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started bash
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started read
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=completed duration=1 read
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started glob
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started grep
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started edit
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started write
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=completed duration=1 write
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started task
+INFO  2026-04-18T13:36:25 +0ms service=permission permission=task pattern=explore ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T13:36:25 +0ms service=permission permission=task pattern=general ruleset=[{"permission":"*","action":"allow","pattern":"*"},{"permission":"doom_loop","action":"ask","pattern":"*"},{"permission":"external_directory","pattern":"*","action":"ask"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"},{"permission":"question","action":"deny","pattern":"*"},{"permission":"plan_enter","action":"deny","pattern":"*"},{"permission":"plan_exit","action":"deny","pattern":"*"},{"permission":"read","pattern":"*","action":"allow"},{"permission":"read","pattern":"*.env","action":"ask"},{"permission":"read","pattern":"*.env.*","action":"ask"},{"permission":"read","pattern":"*.env.example","action":"allow"},{"permission":"question","action":"allow","pattern":"*"},{"permission":"plan_enter","action":"allow","pattern":"*"},{"permission":"external_directory","pattern":"/home/chronos/.local/share/opencode/tool-output/*","action":"allow"}] evaluate
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=completed duration=1 task
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started webfetch
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started todowrite
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started websearch
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=started codesearch
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 codesearch
+INFO  2026-04-18T13:36:25 +1ms service=tool.registry status=started skill
+INFO  2026-04-18T13:36:25 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-04-18T13:36:25 +4ms service=session.prompt status=completed duration=10 resolveTools
+INFO  2026-04-18T13:36:25 +5ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:25 +5ms service=bus type=session.diff publishing
+INFO  2026-04-18T13:36:25 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:25 +11ms service=session.processor sessionID=ses_25f319129ffeNE3550iaIJIJoN messageID=msg_da0ce8fa5001hjHYN1gAl4NfJ4 process
+INFO  2026-04-18T13:36:25 +1ms service=llm providerID=opencode modelID=big-pickle sessionID=ses_25f319129ffeNE3550iaIJIJoN small=false agent=build mode=primary stream
+INFO  2026-04-18T13:36:25 +28ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:35 +10356ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:35 +202ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:35 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:37 +1412ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:37 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:37 +6ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:38 +1516ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:38 +202ms service=bus type=message.part.delta publishing
+INFO  2026-04-18T13:36:38 +3ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:38 +4ms service=bus type=message.part.updated publishing
+INFO  2026-04-18T13:36:38 +11ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:38 +7ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:36:38 +2ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:38 +1ms service=session.prompt sessionID=ses_25f319129ffeNE3550iaIJIJoN step=2 loop
+INFO  2026-04-18T13:36:38 +4ms service=session.prompt sessionID=ses_25f319129ffeNE3550iaIJIJoN exiting loop
+INFO  2026-04-18T13:36:38 +6ms service=bus type=session.status publishing
+INFO  2026-04-18T13:36:38 +0ms service=bus type=session.idle publishing
+INFO  2026-04-18T13:36:38 +13ms service=bus type=session.updated publishing
+INFO  2026-04-18T13:36:38 +6ms service=session.compaction pruning
+INFO  2026-04-18T13:36:38 +3ms service=session.compaction pruned=0 total=0 found
+INFO  2026-04-18T13:36:38 +0ms service=bus type=session.diff publishing
+INFO  2026-04-18T13:36:38 +3ms service=bus type=message.updated publishing
+INFO  2026-04-18T13:43:00 +381968ms service=server-proxy worker shutting down
+INFO  2026-04-18T13:43:00 +2ms service=server-proxy disposing all instances
+INFO  2026-04-18T13:43:00 +1ms service=server-proxy directory=/home/chronos/.opencode disposing instance
+INFO  2026-04-18T13:43:00 +14ms service=bus type=* unsubscribing
+INFO  2026-04-18T13:43:00 +2ms service=bus type=session.updated unsubscribing
+INFO  2026-04-18T13:43:00 +1ms service=bus type=message.updated unsubscribing
+INFO  2026-04-18T13:43:00 +0ms service=bus type=message.part.updated unsubscribing
+INFO  2026-04-18T13:43:00 +1ms service=bus type=session.diff unsubscribing
+INFO  2026-04-18T13:43:00 +1ms service=bus type=session.deleted unsubscribing
